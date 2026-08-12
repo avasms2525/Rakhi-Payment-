@@ -1,56 +1,43 @@
-
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Rakhi Shop Payment</title>
+  <meta charset="UTF-8">
+  <title>Rakhi Shop</title>
   <style>
-    body {
-      font-family: Arial;
-      text-align: center;
-      background: #fff5f0;
-      padding: 40px 20px;
-    }
-    .box {
-      background: white;
-      max-width: 400px;
-      margin: auto;
-      padding: 30px 20px;
-      border-radius: 20px;
-      box-shadow: 0 5px 20px #ddd;
-    }
-    h1 { color: #8b1e1e; }
-    .amount {
-      font-size: 40px;
-      font-weight: bold;
-      margin: 25px;
-    }
-    .pay {
-      display: block;
-      background: #8b1e1e;
-      color: white;
-      padding: 16px;
-      border-radius: 10px;
-      text-decoration: none;
-      font-size: 20px;
-      font-weight: bold;
-    }
+    body{font-family:Arial,sans-serif;text-align:center;background:#fff5f0;padding:25px 15px;margin:0}
+    .box{background:#fff;max-width:430px;margin:auto;padding:28px 20px;border-radius:20px;box-shadow:0 5px 20px #ddd}
+    h1{color:#8b1e1e;margin:5px 0 10px}
+    .intro{color:#555;margin-bottom:25px}
+    .product{border:1px solid #eee;border-radius:15px;padding:18px;margin:15px 0}
+    .product h2{margin:5px 0 10px;font-size:22px}
+    .price{font-size:30px;font-weight:bold;margin:10px}
+    a.btn{display:block;color:white;padding:14px;border-radius:10px;text-decoration:none;font-size:18px;font-weight:bold;margin-top:10px}
+    .order{background:#555}
+    .pay{background:#8b1e1e}
+    .note{font-size:13px;color:#666;margin-top:18px;line-height:1.5}
   </style>
 </head>
-
 <body>
   <div class="box">
     <h1>🎁 Rakhi Shop</h1>
-    <p>Premium Rakhi</p>
+    <p class="intro">Select your Rakhi and complete your order.</p>
 
-    <div class="amount">₹149</div>
+    <div class="product">
+      <h2>Premium Rakhi</h2>
+      <div class="price">₹149</div>
+      <a class="btn order" href="https://docs.google.com/forms/d/e/1FAIpQLScARWSWTBzfeOofkW_QnXSoLYPWNKODRacTTuZCBqiIt6uCzA/viewform?usp=dialog" target="_blank">📝 Fill Order Details</a>
+      <a class="btn pay" href="upi://pay?pa=avishkarjadhav2003@oksbi&pn=Rakhi%20Shop&am=149&cu=INR">Pay ₹149</a>
+    </div>
 
-    <a class="pay"
-       href="upi://pay?pa=avishkarjadhav2003@oksbi&pn=Rakhi%20Shop&am=149&cu=INR">
-       Pay ₹149
-    </a>
+    <div class="product">
+      <h2>Royal Rakhi</h2>
+      <div class="price">₹199</div>
+      <a class="btn order" href="https://docs.google.com/forms/d/e/1FAIpQLScARWSWTBzfeOofkW_QnXSoLYPWNKODRacTTuZCBqiIt6uCzA/viewform?usp=dialog" target="_blank">📝 Fill Order Details</a>
+      <a class="btn pay" href="upi://pay?pa=avishkarjadhav2003@oksbi&pn=Rakhi%20Shop&am=199&cu=INR">Pay ₹199</a>
+    </div>
 
-    <p>Tap above to pay using your UPI app.</p>
+    <p class="note">Please fill in your name, contact number and Rakhi selection before making the payment.</p>
   </div>
 </body>
 </html>
