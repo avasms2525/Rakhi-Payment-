@@ -1,0 +1,56 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rakhi Shop Payment</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      background: #fff5f0;
+      padding: 40px 20px;
+    }
+    .box {
+      background: white;
+      max-width: 400px;
+      margin: auto;
+      padding: 30px 20px;
+      border-radius: 20px;
+      box-shadow: 0 5px 20px #ddd;
+    }
+    h1 { color: #8b1e1e; }
+    .amount {
+      font-size: 40px;
+      font-weight: bold;
+      margin: 25px;
+    }
+    .pay {
+      display: block;
+      background: #8b1e1e;
+      color: white;
+      padding: 16px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-size: 20px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="box">
+    <h1>🎁 Rakhi Shop</h1>
+    <p>Premium Rakhi</p>
+
+    <div class="amount">₹149</div>
+
+    <a class="pay"
+       href="upi://pay?pa=avishkarjadhav2003@oksbi&pn=Rakhi%20Shop&am=149&cu=INR">
+       Pay ₹149
+    </a>
+
+    <p>Tap above to pay using your UPI app.</p>
+  </div>
+</body>
+</html>
